@@ -1,6 +1,5 @@
 # Vulnerability Findings
 
-The following Markdown files document the findings recorded in the working VulnBank assessment report.
 
 | ID | Finding | Severity | File |
 |---|---|---|---|
