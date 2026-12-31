@@ -5,11 +5,11 @@
 | Item | Detail |
 |---|---|
 | Application | VulnBank |
-| Target URL | `http://localhost:5000` |
+| Target URL | `http://127.0.0.1:5000` |
 | Deployment | Local Docker-based laboratory |
 | Platform | Kali Linux |
 | Assessment type | Web application penetration testing |
-| Assessment window | 24–30 December 2026 (as recorded in the working report) |
+| Assessment window | 24–30 December 2026 |
 
 ## In-scope areas
 
